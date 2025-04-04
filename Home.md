@@ -8,6 +8,22 @@ Welcome to the spot_platform wiki! I will be adding to this section later inform
 
 ## `spot_drivers`
 
+L-CAS has created this container to include all the specific ROS drivers and packages (e.g. simulation, control, libraries) that we want to use for the Spot robot platform, we also include things such as Code Server, we define the configuration in this repositories `Dockerfile`.
+
+We build the `spot_drivers` container using the [`docker-build.yml`](https://github.com/LCAS/spot_platform/blob/main/.github/workflows/docker-build.yml) action and publish it with the following image tag:
+```
+lcas.lincoln.ac.uk/lcas/spot_platform:main
+``` 
+
+We base this image on top of the `lcas/ros:jammy-humble` image that is built inside the [lcas/ros-docker-images](https://github.com/LCAS/ros-docker-images) repository, this takes a "base image" and then installs the L-CAS rosdistro apt repositories on top and installs the desktop environment (xfce and novnc).  
+
+The base image in our case is [`ros:humble`](https://github.com/osrf/docker_images/blob/master/ros/humble/ubuntu/jammy/ros-base/Dockerfile), this is published onto Docker Hub by ROS themselves, this takes the `ros:humble-ros-core-jammy` container and install some extra dependencies to make it a full installation.
+
+[`ros:humble-ros-core-jammy`](https://github.com/osrf/docker_images/blob/master/ros/humble/ubuntu/jammy/ros-core/Dockerfile) takes [`ubuntu:jammy`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/Dockerfile?h=jammy-22.04) and installs the base ROS 2 Humble environment.
+
+[`ubuntu:jammy`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/Dockerfile?h=jammy-22.04) is an official image and is made `FROM scratch`, meaning that all it does is add the files needed to make the base Linux container into an Ubuntu container.
+
+
 ## `filebrowser`
 
 This is a web-based filebrowser that opens up the `/home/spot` folder natively on the NUC to a web interface exposed on port 8080.
