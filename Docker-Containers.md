@@ -1,6 +1,6 @@
 In [this repository](https://github.com/lcas/spot_platform) (`spot_platform`) we have the file [`configs/docker-compose.yaml`](https://github.com/LCAS/spot_platform/blob/main/configs/docker-compose.yaml) which spawn three services. This article will explain what they are, and how they function internally, the aim is for you to understand how it is created and deployed in further detail.
 
-This is a diagram that describes how the stack is composed.
+This is a diagram that describes how the stack is composed. The bolder outlined boxes under `spot_platform` are managed by the L-CAS team and are hosted on the L-CAS Docker Registry.
 
 ![spot-docker drawio](https://github.com/user-attachments/assets/20315414-215a-402f-9376-4ef0aa8f21a1)
 
