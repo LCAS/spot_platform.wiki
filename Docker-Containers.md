@@ -2,7 +2,7 @@ In [this repository](https://github.com/lcas/spot_platform) (`spot_platform`) we
 
 This is a diagram that describes how the stack is composed.
 
-![spot-docker drawio](https://github.com/user-attachments/assets/e47022b0-ba6d-4d9a-9af2-5c6767ea2dda)
+![spot-docker drawio](https://github.com/user-attachments/assets/20315414-215a-402f-9376-4ef0aa8f21a1)
 
 # `spot_drivers`
 
