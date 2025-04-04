@@ -6,7 +6,7 @@ This is a diagram that describes how the stack is composed.
 
 # `spot_drivers`
 
-L-CAS has created this container to include all the specific ROS drivers and packages (e.g. simulation, control, libraries) that we want to use for the Spot robot platform, we also include things such as Code Server, we define the configuration in this repositories `Dockerfile`.
+L-CAS has created this container to include all the specific ROS drivers and packages (e.g. simulation, control, libraries, and Code Server) that we want to use for the Spot robot platform, we define the configuration in this repositories [`Dockerfile`](https://github.com/LCAS/spot_platform/blob/main/Dockerfile).
 
 We build the `spot_drivers` container using the [`docker-build.yml`](https://github.com/LCAS/spot_platform/blob/main/.github/workflows/docker-build.yml) action and publish it with the following image tag:
 ```
