@@ -1,6 +1,8 @@
-![spot-docker drawio](https://github.com/user-attachments/assets/0b1e0495-aaa3-4e54-80e6-d40bd44d6311)
+In [this repository](https://github.com/lcas/spot_platform) (`spot_platform`) we have the file `configs/docker-compose.yaml` which spawn three services. This article will explain what they are, and how they function internally, the aim is for you to understand how it is created and deployed in further detail.
 
-`spot_platform` is [this repository](https://github.com/lcas/spot_platform) and inside this repository we have the file `configs/docker-compose.yaml` which spawn three services.
+This is a diagram that describes how the stack is composed.
+
+![spot-docker drawio](https://github.com/user-attachments/assets/0b1e0495-aaa3-4e54-80e6-d40bd44d6311)
 
 # `spot_drivers`
 
