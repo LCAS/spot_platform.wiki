@@ -15,7 +15,7 @@ lcas.lincoln.ac.uk/lcas/spot_platform:main
 
 We base this image on top of the `lcas/ros:jammy-humble` image that is built inside the [lcas/ros-docker-images](https://github.com/LCAS/ros-docker-images) repository, this takes a "base image" and then installs the L-CAS rosdistro apt repositories on top and installs the desktop environment (xfce and novnc).  
 
-The base image in our case is [`ros:humble`](https://github.com/osrf/docker_images/blob/master/ros/humble/ubuntu/jammy/ros-base/Dockerfile), this is published onto Docker Hub by ROS themselves, this takes the `ros:humble-ros-core-jammy` container and install some extra dependencies to make it a full installation.
+The base image in our case is [`ros:humble`](https://github.com/osrf/docker_images/blob/master/ros/humble/ubuntu/jammy/ros-base/Dockerfile), this is published onto Docker Hub by ROS themselves, this takes the [`ros:humble-ros-core-jammy`](https://github.com/osrf/docker_images/blob/master/ros/humble/ubuntu/jammy/ros-core/Dockerfile) container and install some extra dependencies to make it a full installation.
 
 [`ros:humble-ros-core-jammy`](https://github.com/osrf/docker_images/blob/master/ros/humble/ubuntu/jammy/ros-core/Dockerfile) takes [`ubuntu:jammy`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/Dockerfile?h=jammy-22.04) and installs the base ROS 2 Humble environment.
 
